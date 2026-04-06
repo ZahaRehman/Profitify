@@ -1,0 +1,14 @@
+{
+  "name": "crowvex-app",
+  "version": "1.0.0",
+  "description": "Crowvex Shopify App",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install && cd api && npm install && cd ../client && npm install",
+    "build:client": "node init && cd client && npm run build",
+    "start:api": "node init && cd api && npm start",
+    "dev:api": "node init && cd api && npm run dev",
+    "dev:client": "node init && cd client && npm run dev"
+  }
+}

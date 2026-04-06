@@ -1,0 +1,25 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "74b125d5177dbc5b2ff127b38e4a0851"
+name = "Crowvex"
+application_url = "https://unlimited-goosepimply-deandre.ngrok-free.dev"
+embedded = false
+
+# Compliance webhooks (GDPR): configured here app-wide; backend handles them at uri (unified GET/POST).
+[webhooks]
+api_version = "2025-10"
+
+[[webhooks.subscriptions]]
+compliance_topics = ["customers/data_request", "customers/redact", "shop/redact"]
+uri = "https://unlimited-goosepimply-deandre.ngrok-free.dev/api/webhooks"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_customers,read_fulfillments,write_fulfillments,read_orders,write_orders,read_products,read_shipping,write_shipping"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [
+  "https://unlimited-goosepimply-deandre.ngrok-free.dev/api/shopify/oauth/callback"
+]
